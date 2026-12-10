@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Fishing Rod",
+    "price": 15,
+    "tier": 0
+  },
+  {
+    "name": "E-Z Rod",
+    "price": 30,
+    "tier": 1
+  },
+  {
+    "name": "Licorice Rod",
+    "price": 45,
+    "tier": 2
+  },
+  {
+    "name": "Goldenrod",
+    "price": 60,
+    "tier": 3
+  },
+  {
+    "name": "Cursed Fishing Rod",
+    "price": 75,
+    "tier": 4
+  },
+  {
+    "name": "Magical Rainbow Fishing Rod",
+    "price": 90,
+    "tier": 5
+  },
+  {
+    "name": "Thanksgiving Dinner Fishing Rod",
+    "price": 105,
+    "tier": 6
+  },
+  {
+    "name": "Reliable Anomarod",
+    "price": 120,
+    "tier": 7
+  },
+  {
+    "name": "Pristine Anomarod",
+    "price": 135,
+    "tier": 8
+  },
+  {
+    "name": "Exquisite Anomarod",
+    "price": 150,
+    "tier": 9
+  },
+  {
+    "name": "Elegant Anomarod",
+    "price": 165,
+    "tier": 10
+  }
+]

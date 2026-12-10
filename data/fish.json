@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Goldfish",
+    "price": 2,
+    "tier": 0
+  },
+  {
+    "name": "Catfish",
+    "price": 2,
+    "tier": 0
+  },
+  {
+    "name": "Dogfish",
+    "price": 2,
+    "tier": 0
+  },
+  {
+    "name": "Bass",
+    "price": 2,
+    "tier": 0
+  },
+  {
+    "name": "Gar",
+    "price": 2,
+    "tier": 0
+  },
+  {
+    "name": "Mahi Mahi",
+    "price": 2,
+    "tier": 0
+  },
+  {
+    "name": "Sunfish",
+    "price": 2,
+    "tier": 0
+  },
+  {
+    "name": "Whale",
+    "price": 2,
+    "tier": 0
+  },
+  {
+    "name": "Koi Fish",
+    "price": 3,
+    "tier": 0
+  },
+  {
+    "name": "Rainbowfish",
+    "price": 3,
+    "tier": 0
+  },
+  {
+    "name": "Orca",
+    "price": 3,
+    "tier": 1
+  },
+  {
+    "name": "Seahorse",
+    "price": 3,
+    "tier": 1
+  },
+  {
+    "name": "Axolotl",
+    "price": 3,
+    "tier": 1
+  },
+  {
+    "name": "Cuttlefish",
+    "price": 3,
+    "tier": 1
+  },
+  {
+    "name": "Stonefish",
+    "price": 3,
+    "tier": 1
+  },
+  {
+    "name": "Sand Shark",
+    "price": 3,
+    "tier": 1
+  },
+  {
+    "name": "Skeletal Shark",
+    "price": 4,
+    "tier": 1
+  },
+  {
+    "name": "Alpha Great White Shark",
+    "price": 4,
+    "tier": 1
+  },
+  {
+    "name": "Antarctic Icefish",
+    "price": 4,
+    "tier": 1
+  },
+  {
+    "name": "Mutant Fish",
+    "price": 4,
+    "tier": 1
+  },
+  {
+    "name": "Ghost Fish",
+    "price": 4,
+    "tier": 2
+  },
+  {
+    "name": "Clockwork Fish",
+    "price": 4,
+    "tier": 2
+  },
+  {
+    "name": "Neon Squid",
+    "price": 4,
+    "tier": 2
+  },
+  {
+    "name": "Glass Piglet Squid",
+    "price": 4,
+    "tier": 2
+  },
+  {
+    "name": "Firefin",
+    "price": 5,
+    "tier": 2
+  },
+  {
+    "name": "Demon Angler",
+    "price": 5,
+    "tier": 2
+  },
+  {
+    "name": "Dragon Turtle",
+    "price": 5,
+    "tier": 2
+  },
+  {
+    "name": "Mr. Narwhal",
+    "price": 5,
+    "tier": 2
+  },
+  {
+    "name": "Bandaged Mr. Narwhal",
+    "price": 5,
+    "tier": 2
+  },
+  {
+    "name": "Maidmare Fish",
+    "price": 5,
+    "tier": 2
+  },
+  {
+    "name": "Picasso Triggerfish",
+    "price": 5,
+    "tier": 3
+  },
+  {
+    "name": "Pineapple Fish",
+    "price": 5,
+    "tier": 3
+  },
+  {
+    "name": "Swedish Fish",
+    "price": 6,
+    "tier": 3
+  },
+  {
+    "name": "Turkey Fish",
+    "price": 6,
+    "tier": 3
+  },
+  {
+    "name": "Gingerbread Fish",
+    "price": 6,
+    "tier": 3
+  },
+  {
+    "name": "Weird Manta Ray",
+    "price": 6,
+    "tier": 3
+  },
+  {
+    "name": "Absolutely Real Elephant Fish",
+    "price": 6,
+    "tier": 3
+  },
+  {
+    "name": "Totally Legit Bunnyfish",
+    "price": 6,
+    "tier": 3
+  },
+  {
+    "name": "Double-Headed Angel-Devil Fish",
+    "price": 6,
+    "tier": 3
+  },
+  {
+    "name": "Lobster",
+    "price": 6,
+    "tier": 3
+  },
+  {
+    "name": "Crawdad",
+    "price": 7,
+    "tier": 4
+  },
+  {
+    "name": "Hermit Crab",
+    "price": 7,
+    "tier": 4
+  },
+  {
+    "name": "Alaskan King Crab",
+    "price": 7,
+    "tier": 4
+  },
+  {
+    "name": "Dungeonist Crab",
+    "price": 7,
+    "tier": 4
+  },
+  {
+    "name": "Purple Shore Crab",
+    "price": 7,
+    "tier": 4
+  }
+]

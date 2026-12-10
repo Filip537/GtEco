@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Fishing Hat",
+    "price": 30,
+    "tier": 0
+  },
+  {
+    "name": "Fisherman's Overalls",
+    "price": 30,
+    "tier": 1
+  },
+  {
+    "name": "Mega-Hooky Vest",
+    "price": 30,
+    "tier": 2
+  },
+  {
+    "name": "Tackle Box",
+    "price": 30,
+    "tier": 3
+  },
+  {
+    "name": "Lobster Trap",
+    "price": 30,
+    "tier": 4
+  }
+]

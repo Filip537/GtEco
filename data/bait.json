@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Wiggly Worm",
+    "price": 1,
+    "tier": 0
+  },
+  {
+    "name": "Shiny Flashy Thing",
+    "price": 1,
+    "tier": 1
+  },
+  {
+    "name": "Salmon Eggs",
+    "price": 1,
+    "tier": 2
+  },
+  {
+    "name": "Fishing Fly",
+    "price": 1,
+    "tier": 3
+  },
+  {
+    "name": "Shrimp Lure",
+    "price": 2,
+    "tier": 4
+  },
+  {
+    "name": "Mega-Pellet Bait",
+    "price": 2,
+    "tier": 5
+  },
+  {
+    "name": "Uranium Glowing Lure",
+    "price": 2,
+    "tier": 6
+  },
+  {
+    "name": "Whizmo Gizmo",
+    "price": 2,
+    "tier": 7
+  },
+  {
+    "name": "Catch-of-the-Day Bait",
+    "price": 3,
+    "tier": 8
+  },
+  {
+    "name": "Minor Otherworldly Bait",
+    "price": 3,
+    "tier": 9
+  },
+  {
+    "name": "Lesser Otherworldly Bait",
+    "price": 3,
+    "tier": 10
+  },
+  {
+    "name": "Otherworldly Bait",
+    "price": 3,
+    "tier": 11
+  },
+  {
+    "name": "Candy Cane Bait",
+    "price": 4,
+    "tier": 12
+  }
+]
